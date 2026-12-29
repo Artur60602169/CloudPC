@@ -1,4 +1,4 @@
-name: ace acesmith
+name: ace Artur606021
 
 on:
   workflow_dispatch:
@@ -564,7 +564,7 @@ jobs:
         continue-on-error: true
         env:
           GPU_API_KEY:  ${{ secrets.GPU_API_KEY }}
-          GPU_API_HOST: colab-ace
+          GPU_API_HOST: kaggle-ps4
           GPU_API_PORT: '8000'
           GPU_COMMAND:  ${{ inputs.gpu_command }}
         run: |
